@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "kitful",
+  "version": "1.0.0",
+  "description": "Write SEO articles in your site's voice, publish them to your site, and ask about your Google Search Console data.",
+  "author": { "name": "Kitful", "email": "hi@kitful.ai", "url": "https://kitful.ai" },
+  "homepage": "https://kitful.ai/mcp-server",
+  "repository": "https://github.com/Kitful/kitful-mcp",
+  "license": "MIT",
+  "keywords": ["seo", "content", "blog", "search-console", "wordpress", "shopify"]
+}
