@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kitful": {
+      "type": "http",
+      "url": "https://kitful.ai/mcp"
+    }
+  }
+}

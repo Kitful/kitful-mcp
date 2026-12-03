@@ -1,0 +1,19 @@
+{
+  "name": "kitful",
+  "version": "1.0.1",
+  "description": "Write SEO articles in your site's voice, publish them to your site, and ask about your Google Search Console data.",
+  "author": {
+    "name": "Kitful",
+    "url": "https://kitful.ai"
+  },
+  "homepage": "https://kitful.ai/mcp-server",
+  "repository": "https://github.com/Kitful/kitful-mcp",
+  "license": "MIT",
+  "keywords": [
+    "kitful",
+    "kitful.ai",
+    "kitful seo",
+    "kitful mcp"
+  ],
+  "logo": "assets/logo.png"
+}
